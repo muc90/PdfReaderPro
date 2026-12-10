@@ -7,11 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+---
+
+## [2.6.1] - 2026-12-10
+
 ### Added
 - **Chinese** - The app is available in Simplified Chinese (#107)
 - **Help Translate** - A link in Settings to translate the app on Crowdin
 
 ### Changed
+- **Updates** - The app checks for new versions in the muc90/PdfReaderPro fork
 - **Screen Reader Support** - TalkBack no longer reads "Decorative image" on every row, settings and tool options read as one switch or checkbox with their state, selected options and colors are announced, section titles are headings, and search results and tool progress are read out as they change
 
 ### Fixed
