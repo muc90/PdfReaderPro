@@ -33,7 +33,7 @@ class SettingsViewModel(
 
     companion object {
         private const val TAG = "UpdateChecker"
-        private const val GITHUB_OWNER = "ahmmedrejowan"
+        private const val GITHUB_OWNER = "muc90"
         private const val GITHUB_REPO = "PdfReaderPro"
     }
 
